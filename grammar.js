@@ -1,3 +1,11 @@
+function ci(keyword) {
+    const pattern = keyword
+        .split('')
+        .map(c => /[a-z]/i.test(c) ? `[${c.toLowerCase()}${c.toUpperCase()}]` : c)
+        .join('');
+    return alias(new RegExp(pattern), keyword);
+}
+
 export default grammar({
     name: 'mif',
 
@@ -13,19 +21,19 @@ export default grammar({
         ),
 
         header_assignment: $ => seq(
-            field('key', choice('DEPTH', 'WIDTH', 'ADDRESS_RADIX', 'DATA_RADIX')),
+            field('key', choice(ci('DEPTH'), ci('WIDTH'), ci('ADDRESS_RADIX'), ci('DATA_RADIX'))),
             '=',
             field('value', choice($.number, $.radix)),
             ';'
         ),
 
-        radix: $ => choice('BIN', 'DEC', 'HEX', 'OCT', 'UNS'),
+        radix: $ => choice(ci('BIN'), ci('DEC'), ci('HEX'), ci('OCT'), ci('UNS')),
 
         content_block: $ => seq(
-            'CONTENT',
-            'BEGIN',
+            ci('CONTENT'),
+            ci('BEGIN'),
             repeat($.memory_entry),
-            'END',
+            ci('END'),
             ';'
         ),
 

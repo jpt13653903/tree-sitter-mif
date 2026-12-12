@@ -1,0 +1,94 @@
+================================================================================
+DEC address with DEC words
+================================================================================
+
+-- 256 words by 16 bits wide
+depth = 256;
+width = 16;
+address_radix = dec;
+data_radix = dec; -- options: bin, oct, hex, dec (signed), uns (unsigned)
+
+content begin
+    0         :  100;
+    1         :  -50;
+    [ 2.. 10] :    0;      -- sets addresses 2 through 10 to 0
+    [11..255] : 1023; -- sets addresses 11 through 255 to 1023
+end;
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (comment)
+  (header_assignment
+    value: (number))
+  (header_assignment
+    value: (number))
+  (header_assignment
+    value: (radix))
+  (header_assignment
+    value: (radix))
+  (comment)
+  (content_block
+    (memory_entry
+      address: (address)
+      data: (data_value))
+    (memory_entry
+      address: (address)
+      data: (data_value))
+    (memory_entry
+      address: (address_range
+        start: (address)
+        end: (address))
+      data: (data_value))
+    (comment)
+    (memory_entry
+      address: (address_range
+        start: (address)
+        end: (address))
+      data: (data_value))
+    (comment)))
+
+================================================================================
+HEX address with BIN words
+================================================================================
+
+-- 32 words by 8 bits wide
+depth = 32;
+width = 8;
+address_radix = hex;
+data_radix = bin;
+
+content begin
+    00:       00000000;
+    01:       00000001 00000010 00000011;
+    [04..1f]: 00000000; -- range syntax for remaining addresses
+end;
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (comment)
+  (header_assignment
+    value: (number))
+  (header_assignment
+    value: (number))
+  (header_assignment
+    value: (radix))
+  (header_assignment
+    value: (radix))
+  (content_block
+    (memory_entry
+      address: (address)
+      data: (data_value))
+    (memory_entry
+      address: (address)
+      data: (data_value)
+      data: (data_value)
+      data: (data_value))
+    (memory_entry
+      address: (address_range
+        start: (address)
+        end: (address))
+      data: (data_value))
+    (comment)))
+

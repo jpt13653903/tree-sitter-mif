@@ -18,9 +18,9 @@ require("tree-sitter-manager").setup({
     languages = {
         mif = {
             install_info = {
-                url      = 'https://github.com/jpt13653903/tree-sitter-mif',
-                revision = 'master',
-                queries  = 'queries',
+                url              = 'https://github.com/jpt13653903/tree-sitter-mif',
+                revision         = 'master',
+                queries          = 'queries',
                 use_repo_queries = true,
             },
         },
