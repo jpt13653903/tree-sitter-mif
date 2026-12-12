@@ -13,8 +13,16 @@
           }
         },
         {
-          "type": "SYMBOL",
-          "name": "content_block"
+          "type": "CHOICE",
+          "members": [
+            {
+              "type": "SYMBOL",
+              "name": "content_block"
+            },
+            {
+              "type": "BLANK"
+            }
+          ]
         }
       ]
     },

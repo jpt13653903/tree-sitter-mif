@@ -17,7 +17,7 @@ export default grammar({
     rules: {
         source_file: $ => seq(
             repeat($.header_assignment),
-            $.content_block
+            optional($.content_block)
         ),
 
         header_assignment: $ => seq(
