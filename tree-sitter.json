@@ -1,0 +1,40 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "mif",
+      "camelcase": "MIF",
+      "title": "MIF",
+      "scope": "source.mif",
+      "path": ".",
+      "file-types": [
+        "mif"
+      ],
+      "highlights": "queries/highlights.scm",
+      "injection-regex": "^mif$"
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "license": "MIT",
+    "description": "Altera Memory Initialisation File (MIF) parser for syntax highlighting",
+    "authors": [
+      {
+        "name": "John-Philip Taylor"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/jpt13653903/tree-sitter-mif"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "java": false,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
+  }
+}

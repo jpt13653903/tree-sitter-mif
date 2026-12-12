@@ -1,0 +1,231 @@
+[
+  {
+    "type": "address",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "address_range",
+    "named": true,
+    "fields": {
+      "end": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "address",
+            "named": true
+          }
+        ]
+      },
+      "start": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "address",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "content_block",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "memory_entry",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "data_value",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "header_assignment",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "ADDRESS_RADIX",
+            "named": false
+          },
+          {
+            "type": "DATA_RADIX",
+            "named": false
+          },
+          {
+            "type": "DEPTH",
+            "named": false
+          },
+          {
+            "type": "WIDTH",
+            "named": false
+          }
+        ]
+      },
+      "value": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "number",
+            "named": true
+          },
+          {
+            "type": "radix",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "memory_entry",
+    "named": true,
+    "fields": {
+      "address": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "address",
+            "named": true
+          },
+          {
+            "type": "address_range",
+            "named": true
+          }
+        ]
+      },
+      "data": {
+        "multiple": true,
+        "required": true,
+        "types": [
+          {
+            "type": "data_value",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "radix",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "source_file",
+    "named": true,
+    "root": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "content_block",
+          "named": true
+        },
+        {
+          "type": "header_assignment",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "..",
+    "named": false
+  },
+  {
+    "type": ":",
+    "named": false
+  },
+  {
+    "type": ";",
+    "named": false
+  },
+  {
+    "type": "=",
+    "named": false
+  },
+  {
+    "type": "ADDRESS_RADIX",
+    "named": false
+  },
+  {
+    "type": "BEGIN",
+    "named": false
+  },
+  {
+    "type": "BIN",
+    "named": false
+  },
+  {
+    "type": "CONTENT",
+    "named": false
+  },
+  {
+    "type": "DATA_RADIX",
+    "named": false
+  },
+  {
+    "type": "DEC",
+    "named": false
+  },
+  {
+    "type": "DEPTH",
+    "named": false
+  },
+  {
+    "type": "END",
+    "named": false
+  },
+  {
+    "type": "HEX",
+    "named": false
+  },
+  {
+    "type": "OCT",
+    "named": false
+  },
+  {
+    "type": "UNS",
+    "named": false
+  },
+  {
+    "type": "WIDTH",
+    "named": false
+  },
+  {
+    "type": "[",
+    "named": false
+  },
+  {
+    "type": "]",
+    "named": false
+  },
+  {
+    "type": "comment",
+    "named": true,
+    "extra": true
+  },
+  {
+    "type": "number",
+    "named": true
+  }
+]
