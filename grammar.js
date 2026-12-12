@@ -45,7 +45,7 @@ export default grammar({
         ),
 
         address: $ => /[0-9A-Fa-f]+/,
-        data_value: $ => /[0-9A-Fa-f]+/,
+        data_value: $ => /-?[0-9A-Fa-f]+/,
         number: $ => /\d+/,
 
         comment: $ => token(choice(

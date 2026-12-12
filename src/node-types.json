@@ -1,10 +1,5 @@
 [
   {
-    "type": "address",
-    "named": true,
-    "fields": {}
-  },
-  {
     "type": "address_range",
     "named": true,
     "fields": {
@@ -44,11 +39,6 @@
         }
       ]
     }
-  },
-  {
-    "type": "data_value",
-    "named": true,
-    "fields": {}
   },
   {
     "type": "header_assignment",
@@ -220,9 +210,17 @@
     "named": false
   },
   {
+    "type": "address",
+    "named": true
+  },
+  {
     "type": "comment",
     "named": true,
     "extra": true
+  },
+  {
+    "type": "data_value",
+    "named": true
   },
   {
     "type": "number",

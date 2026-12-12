@@ -206,7 +206,7 @@
     },
     "data_value": {
       "type": "PATTERN",
-      "value": "[0-9A-Fa-f]+"
+      "value": "-?[0-9A-Fa-f]+"
     },
     "number": {
       "type": "PATTERN",
